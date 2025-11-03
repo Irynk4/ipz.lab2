@@ -1,0 +1,20 @@
+<project name="lab_2" default="generate-javadoc" basedir=".">
+
+    <property name="doc.dir" value="doc"/>
+    <property name="src.dir" value="src"/>
+
+    <target name="generate-javadoc">
+        <mkdir dir="${doc.dir}"/>
+
+        <javadoc destdir="${doc.dir}" sourcepath="${src.dir}">
+            <packageset dir="${src.dir}">
+                <include name="**"/>
+            </packageset>
+        </javadoc>
+    </target>
+
+    <target name="clean">
+        <delete dir="${doc.dir}"/>
+    </target>
+
+</project>
